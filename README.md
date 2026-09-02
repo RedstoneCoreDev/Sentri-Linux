@@ -1,2 +1,2 @@
-# Sentri-Linux-
+# Sentri (Linux)
 Sentri (Linux)
